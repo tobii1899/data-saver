@@ -2343,5 +2343,50 @@
         "expiries": 8
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "symbols": [
+      {
+        "symbol": "AAPL",
+        "date": "2026-12-09",
+        "status": "ok",
+        "rows": 812,
+        "spot": 354.04998779296875,
+        "expiries": 8
+      },
+      {
+        "symbol": "GLD",
+        "date": "2026-12-09",
+        "status": "ok",
+        "rows": 1439,
+        "spot": 344.6099853515625,
+        "expiries": 8
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2026-12-09",
+        "status": "ok",
+        "rows": 1725,
+        "spot": 129.86000061035156,
+        "expiries": 8
+      },
+      {
+        "symbol": "SPY",
+        "date": "2026-12-09",
+        "status": "ok",
+        "rows": 2071,
+        "spot": 724.3599853515625,
+        "expiries": 8
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2026-12-09",
+        "status": "ok",
+        "rows": 1359,
+        "spot": 364.70001220703125,
+        "expiries": 8
+      }
+    ]
   }
 ]
