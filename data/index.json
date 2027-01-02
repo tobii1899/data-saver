@@ -3098,5 +3098,50 @@
         "expiries": 8
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "symbols": [
+      {
+        "symbol": "AAPL",
+        "date": "2027-01-02",
+        "status": "ok",
+        "rows": 785,
+        "spot": 337.3299865722656,
+        "expiries": 8
+      },
+      {
+        "symbol": "GLD",
+        "date": "2027-01-02",
+        "status": "ok",
+        "rows": 1353,
+        "spot": 326.8800048828125,
+        "expiries": 8
+      },
+      {
+        "symbol": "NVDA",
+        "date": "2027-01-02",
+        "status": "ok",
+        "rows": 980,
+        "spot": 134.85000610351562,
+        "expiries": 8
+      },
+      {
+        "symbol": "SPY",
+        "date": "2027-01-02",
+        "status": "ok",
+        "rows": 2311,
+        "spot": 723.4099731445312,
+        "expiries": 8
+      },
+      {
+        "symbol": "TSLA",
+        "date": "2027-01-02",
+        "status": "ok",
+        "rows": 1258,
+        "spot": 389.989990234375,
+        "expiries": 8
+      }
+    ]
   }
 ]
